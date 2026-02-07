@@ -1,0 +1,49 @@
+POST http://localhost:5253/api/session/admin
+Content-Type: application/json
+
+{
+  "password": "1234"
+}
+
+
+POST http://localhost:5253/api/account/create
+Content-Type: application/json
+
+{
+  "SessionKey": "",
+  "Balance": 1000,
+  "Pin": "1111"
+}
+
+POST http://localhost:5253/api/session/user
+Content-Type: application/json
+
+{
+  "Id": 1,
+  "Pincode": "1111"
+}
+
+POST http://localhost:5253/api/operation/deposit
+Content-Type: application/json
+
+{
+  "sessionKey": "",
+  "value": 50
+}
+
+POST http://localhost:5253/api/operation/withdraw
+Content-Type: application/json
+
+{
+  "sessionKey": "",
+  "value": 50
+}
+
+POST http://localhost:5253/api/operation/history
+Content-Type: application/json
+
+{
+  "sessionKey": "",
+}
+
+efb315a2-ab02-47e9-a4b7-c908bdc1a3c9

@@ -1,0 +1,12 @@
+@Lab5.WebApi_HostAddress = http://localhost:5253
+
+
+
+POST http://localhost:5253/api/operation/history
+Content-Type: application/json
+
+{
+  "sessionKey": "efb315a2-ab02-47e9-a4b7-c908bdc1a3c9"
+}
+
+
